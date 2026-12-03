@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tiến Lộc">
+  <defs>
+    <linearGradient id="tl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14a556"/>
+      <stop offset="1" stop-color="#0a5e30"/>
+    </linearGradient>
+    <clipPath id="tl-drop">
+      <path d="M32 9C32 9 15 27.5 15 39.5a17 17 0 0 0 34 0C49 27.5 32 9 32 9z"/>
+    </clipPath>
+  </defs>
+
+  <!-- nền -->
+  <rect width="64" height="64" rx="15" fill="url(#tl-bg)"/>
+
+  <!-- giọt nước -->
+  <path d="M32 9C32 9 15 27.5 15 39.5a17 17 0 0 0 34 0C49 27.5 32 9 32 9z" fill="#ffffff"/>
+
+  <!-- tòa nhà bên trong giọt nước -->
+  <g clip-path="url(#tl-drop)" fill="#0f8a45">
+    <rect x="20" y="40" width="7" height="20"/>
+    <rect x="28.5" y="31" width="8" height="29"/>
+    <rect x="38" y="36" width="7" height="24"/>
+    <!-- cửa sổ -->
+    <g fill="#ffffff">
+      <rect x="22" y="43" width="3" height="2.2" rx=".5"/>
+      <rect x="22" y="48" width="3" height="2.2" rx=".5"/>
+      <rect x="30.6" y="34.5" width="3.8" height="2.2" rx=".5"/>
+      <rect x="30.6" y="39.5" width="3.8" height="2.2" rx=".5"/>
+      <rect x="30.6" y="44.5" width="3.8" height="2.2" rx=".5"/>
+      <rect x="40" y="39.5" width="3" height="2.2" rx=".5"/>
+      <rect x="40" y="44.5" width="3" height="2.2" rx=".5"/>
+    </g>
+  </g>
+
+  <!-- vệt sáng -->
+  <path d="M22.5 33.5c.8-3.6 3.4-7.6 5.6-10.6" fill="none" stroke="#c6f432" stroke-width="3" stroke-linecap="round"/>
+</svg>
