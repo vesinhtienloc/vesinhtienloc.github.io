@@ -333,6 +333,9 @@ h1, h2 { text-wrap: balance; }
 @media (max-width: 1024px) {
   :root { --header-h: 68px; }
   .menu-toggle { display: grid; }
+  /* backdrop-filter khiến menu (position:fixed) bị kẹt trong header trên iPhone → tắt ở màn nhỏ */
+  .site-header { background: #fff; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  body.menu-open .site-header { z-index: 95; }
   .nav { position: fixed; top: 0; right: 0; bottom: 0; width: min(340px, 86vw); background: #fff; z-index: 90; padding: 84px 20px 24px; overflow-y: auto; transform: translateX(100%); transition: transform .3s var(--ease); box-shadow: -20px 0 40px rgba(0, 0, 0, .12); visibility: hidden; }
   .nav.open { transform: none; visibility: visible; }
   .nav ul { flex-direction: column; gap: 2px; }
