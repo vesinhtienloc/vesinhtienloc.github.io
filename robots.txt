@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://trongduc0708.github.io/tienloc/sitemap.xml
