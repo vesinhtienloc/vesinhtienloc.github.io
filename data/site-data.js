@@ -20,7 +20,7 @@ window.SITE_DATA = {
   seo: {
     // Tên miền của website khi đưa lên mạng, ví dụ: 'https://vesinhtienloc.vn'
     // Để trống nếu chưa có. Khi có tên miền, điền vào rồi chạy build lại.
-    siteUrl: 'https://trongduc0708.github.io/tienloc',
+    siteUrl: 'https://vesinhtienloc.github.io',
     // Tiêu đề nên dưới 60 ký tự, mô tả dưới 160 ký tự để Google không cắt bớt
     title: 'Vệ Sinh Công Nghiệp Tiến Lộc | Sau xây dựng, nhà xưởng',
     description: 'Vệ sinh công nghiệp Tiến Lộc: sau xây dựng, nhà xưởng, tòa nhà, lau kính tại Hà Nội, Bắc Ninh. Khảo sát, báo giá miễn phí. Gọi 0365 174 920.',
